@@ -10,7 +10,7 @@ This dashboard integrates several public datasets to track economic, demographic
 
 - **Years Used:** 2017–2023  
 - **Geography:** Census Block Groups (Granville County, NC)  
-- **Tables Accessed via `censusdis`:**
+- **Tables Accessed via [`censusdis`](https://github.com/DSAC-US/censusdis):**
   - **B25070:** Gross Rent as a Percentage of Household Income
   - **B25064:** Median Gross Rent
   - **B19013:** Median Household Income
@@ -19,6 +19,8 @@ This dashboard integrates several public datasets to track economic, demographic
   - **B01001:** Age Distribution (Senior Share)
   - **B25002:** Vacancy Status
   - **B03002:** Race and Hispanic Origin
+
+> Learn how these tables were processed in the [Methodology](Methodology) page.
 
 ---
 
@@ -40,7 +42,7 @@ This dashboard integrates several public datasets to track economic, demographic
 **Source:** [TIGER/Line Shapefiles](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html)
 
 - **File Used:** `tl_2024_37_bg.shp`  
-- **Purpose:** Provides the spatial geometries for Census Block Groups in North Carolina (FIPS = 37)
+- **Purpose:** Provides spatial geometries for Census Block Groups in North Carolina (FIPS = 37)
 
 ---
 
@@ -50,18 +52,22 @@ This dashboard integrates several public datasets to track economic, demographic
   [GitHub Repo](https://github.com/DSAC-US/censusdis)
 - **`folium`:** For interactive mapping with Leaflet  
   [Folium Docs](https://python-visualization.github.io/folium/)
-- **`Leaflet.TimeDimension`:** Enables year-by-year animation on maps  
+- **`Leaflet.TimeDimension`:** Enables animated time-series maps  
   [TimeDimension Plugin](https://github.com/socib/Leaflet.TimeDimension)
+
+> Dashboard implementation details are described in [Methodology](Methodology).  
+> See also: [Change Logs](Change%20Log)
 
 ---
 
 ## 📝 Locally Informed Context
 
-- Additional insights were gathered through:
-  - Interviews with local planners and housing advocates
-  - Qualitative review of development and construction trends
-  - Analysis of ownership patterns, zoning, and permitting data in Oxford and Granville County
+Additional insights were gathered through:
 
-These inputs contextualize quantitative change and guide interpretation of displacement risks and affordability shifts in historically Black neighborhoods and areas of rapid development.
+- Interviews with local planners and housing advocates
+- Review of local development and construction trends
+- Observations on ownership patterns, zoning, and permits in Oxford
+
+These inputs help interpret data shifts and inform [Case Studies](Case%20Studies) on displacement, affordability, and demographic change.
 
 ---
