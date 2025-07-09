@@ -65,7 +65,7 @@ See [Change Logs](Change Log) →
 
 Data Sources
 
-[Change Logs](Change Log)
+[Change Logs](Change-Logs)
 
 Case Studies
 
