@@ -61,7 +61,7 @@ Tract 370779704001 experienced steady rent increases with stable poverty, but sh
 See [Change Logs](Change-Log.md) →
 
 📂 Related Pages
-[Methodology](Methodology.md)
+[Methodology](methodology.md)
 
 Data Sources
 
