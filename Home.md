@@ -58,14 +58,14 @@ Tract 370779704003 saw rising income and rent but flat rent burden, likely due t
 
 Tract 370779704001 experienced steady rent increases with stable poverty, but shifting racial composition and rising rent burden.
 
-See [Change Logs](Change-Log.md) →
+See [Change Logs](Change Log) →
 
 📂 Related Pages
-[Methodology](methodology.md)
+[Methodology](methodology)
 
 Data Sources
 
-[Change Logs](Change-Log.md)
+[Change Logs](Change Log)
 
 Case Studies
 
