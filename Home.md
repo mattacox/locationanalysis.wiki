@@ -40,7 +40,7 @@ Race/ethnicity changes tracked to identify demographic displacement.
 
 Dashboard built with Folium, using Leaflet.TimeDimension to animate change.
 
-See full Methodology →
+See full [Methodology](Methodology.md) →
 
 🔍 Use the Dashboard To:
 Identify neighborhoods at high risk of residential displacement.
@@ -58,14 +58,14 @@ Tract 370779704003 saw rising income and rent but flat rent burden, likely due t
 
 Tract 370779704001 experienced steady rent increases with stable poverty, but shifting racial composition and rising rent burden.
 
-See Change Logs →
+See [Change Logs](Change-Log.md) →
 
 📂 Related Pages
-Methodology
+[Methodology](Methodology.md)
 
 Data Sources
 
-Change Logs
+[Change Logs](Change-Log.md)
 
 Case Studies
 
