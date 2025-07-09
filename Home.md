@@ -40,7 +40,7 @@ Race/ethnicity changes tracked to identify demographic displacement.
 
 Dashboard built with Folium, using Leaflet.TimeDimension to animate change.
 
-See full [Methodology](Methodology.md) →
+See full [Methodology](methodology) →
 
 🔍 Use the Dashboard To:
 Identify neighborhoods at high risk of residential displacement.
