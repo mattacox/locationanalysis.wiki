@@ -1,4 +1,5 @@
 🏠 Oxford, NC Displacement Risk Dashboard (2017–2023)
+
 This interactive dashboard visualizes demographic, housing, and economic change across Census block groups in Oxford, North Carolina from 2017 to 2023, using data from the American Community Survey (ACS), the USDA Food Access Atlas, and locally informed annotations.
 
 The dashboard highlights areas of potential displacement risk, tracks rent burden, poverty, racial/ethnic change, and housing stress, and provides a year-by-year animated interface for community planning and analysis.
