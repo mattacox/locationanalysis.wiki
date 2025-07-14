@@ -50,15 +50,16 @@ Each block group is scored annually on:
 - **Tract 370779704003** saw rising income and rent but flat rent burden, likely due to new apartment construction with out-of-town Black landlords  
 - **Tract 370779704001** experienced steady rent increases with stable poverty, but shifting racial composition and rising rent burden  
 
-➡️ See [Change Logs](Change%20Log) →
+➡️ See [Change Logs](ChangeLog) →
 
 ---
 
 ## 📂 Related Pages
 
 - [Methodology](Methodology)  
-- [Data Sources](Data%20Sources)  
-- [Change Logs](Change%20Log)  
-- [Case Studies](Case%20Studies)  
+- [Data Sources](DataSources)  
+- [Change Logs](ChangeLog)
+- [Retail / Brand Analysis](BrandAnalysis)  
+- [Case Studies](CaseStudies)  
 
 ---
