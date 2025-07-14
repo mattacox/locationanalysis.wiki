@@ -6,7 +6,7 @@ This page summarizes the brand suitability modeling used to evaluate whether pop
 
 ## 🧭 Purpose
 
-The Town of Oxford is considering **non-contiguous annexation** to grow its tax base and reach a population of 10,000 — a key threshold for attracting major retail chains and grocery stores. This analysis evaluates:
+The City of Oxford is considering **non-contiguous annexation** to grow its tax base and reach a population of 10,000 — a perceived key threshold for attracting major retail chains, eateries, and grocery stores. This analysis evaluates:
 
 - Whether new rooftops (population) correspond with **retail potential**
 - Whether amenities like grocery stores are likely to follow population growth
@@ -18,7 +18,7 @@ The Town of Oxford is considering **non-contiguous annexation** to grow its tax 
 
 We use a logistic regression model trained on census tract or block group data to predict the **suitability of an area for new store placement**, based on:
 
-- **Demographics** (income, age, race/ethnicity)
+- **Demographics** (income, education, etc.)
 - **Workforce access** (LEHD WAC data)
 - **Retail accessibility** (existing land use and RUCA codes)
 - **Housing indicators** (renter share, cost burden, vacancy)
