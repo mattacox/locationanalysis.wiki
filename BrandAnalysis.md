@@ -68,6 +68,6 @@ Model details:
 ## 🔗 Code
 
 The full script is available here:
-[run_brand_analysis.py](https://github.com/mattacox/locationanalysis/blob/main/scripts/run_brand_analysis.py)
+[run_brand_analysis.py](https://github.com/mattacox/locationanalysis/scripts/run_brand_analysis.py)
 
 Return to [Home](Home) | See [Methodology](Methodology) | View [Change Logs](ChangeLog)
