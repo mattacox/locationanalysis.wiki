@@ -65,5 +65,9 @@ Model details:
 - Calibrate with local permit data and planned development
 - Integrate with displacement dashboard to assess tradeoffs between **retail growth and housing stability**
 
-Return to [Home](Home) | See [Methodology](Methodology) | View [Change Logs](ChangeLog)
+## 🔗 Code
 
+The full script is available here:
+[run_brand_analysis.py](https://github.com/mattacox/locationanalysis/blob/main/scripts/run_brand_analysis.py)
+
+Return to [Home](Home) | See [Methodology](Methodology) | View [Change Logs](ChangeLog)
