@@ -47,7 +47,7 @@ Each block group is scored annually on:
 ## 📈 Sample Findings
 
 - **Tract 370779703002** saw median income rise from $36K to $104K and Black share fall from 46% to 5% between 2017–2023  
-- **Tract 370779704003** saw rising income and rent but flat rent burden, likely due to new apartment construction with out-of-town Black landlords  
+- **Tract 370779704003** saw rising income and rent but flat rent burden, likely due to new apartment construction.
 - **Tract 370779704001** experienced steady rent increases with stable poverty, but shifting racial composition and rising rent burden  
 
 ➡️ See [Change Logs](ChangeLog) →
