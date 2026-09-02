@@ -56,7 +56,7 @@ This dashboard integrates several public datasets to track economic, demographic
   [TimeDimension Plugin](https://github.com/socib/Leaflet.TimeDimension)
 
 > Dashboard implementation details are described in [Methodology](Methodology).  
-> See also: [Change Logs](Change%20Log)
+> See also: [Change Logs](ChangeLog)
 
 ---
 
@@ -68,6 +68,6 @@ Additional insights were gathered through:
 - Review of local development and construction trends
 - Observations on ownership patterns, zoning, and permits in Oxford
 
-These inputs help interpret data shifts and inform [Case Studies](Case%20Studies) on displacement, affordability, and demographic change.
+These inputs help interpret data shifts and inform [Case Studies](CaseStudies) on displacement, affordability, and demographic change.
 
 ---
